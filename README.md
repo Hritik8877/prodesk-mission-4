@@ -1,4 +1,4 @@
-# AI Cover Letter Generator ✨
+# AI Cover Letter Generator 
 
 <div align="center">
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
@@ -24,11 +24,11 @@
 
 ---
 
-## 📋 Overview
+##  Overview
 
 The AI Cover Letter Generator is a powerful tool that transforms user input (skills, experience, job description) into tailored, professional cover letters. Built with React and styled with Tailwind CSS, this application demonstrates modern web development practices including component-based architecture, state management, and responsive design.
 
-### 🎯 Purpose
+###  Purpose
 
 This project serves as a practical example of:
 - Building AI-integrated applications
@@ -37,7 +37,7 @@ This project serves as a practical example of:
 - Creating responsive, professional UIs with Tailwind CSS
 - Simulating AI responses for development and testing
 
-## ✨ Features
+##  Features
 
 ### Core Functionality
 - **Smart Form Interface**: Collect all necessary information including:
@@ -60,9 +60,6 @@ This project serves as a practical example of:
 - **Pro Tips**: Helpful suggestions for better results
 - **Smooth Animations**: Subtle transitions and loading indicators
 
-## 🚀 Demo
-
-[Live Demo Link - Add your deployed app link here]
 
 ### Screenshots
 ## form interface
